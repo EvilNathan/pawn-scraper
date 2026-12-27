@@ -1,3 +1,11 @@
+# pawn-scraper — Rust port (Fase 8)
+
+> **Rust rewrite** untuk [samp-server-rust](https://github.com/NathanKanaeru/samp-rust) (Fase 8 plugin ABI), clean-room dari `.inc`/README publik asli saja (source asli tidak dibaca/disalin). Kode Rust di [`rust/`](rust/): 13 native parser HTML/CSS sendiri + HTTP(S), 6 test. Ledger native/forward + bagian BELUM TERBUKTI: `rust/crates/plugin-scraper/QA-LEDGER.md`.
+>
+> Credits: plugin asli oleh penulis [Sreyas-Sreelal/pawn-scraper](https://github.com/Sreyas-Sreelal/pawn-scraper). Licence: licence repo asli (lihat LICENSE di repo ini) berlaku juga untuk rewrite Rust ini. Bagian dari [awesome-samp-rust-plugins](https://github.com/EvilNathan/awesome-samp-rust-plugins), topic `samp-rust-plugin`. README asli di bawah.
+
+---
+
 # pawn-scraper
 ![Build](https://github.com/sreyas-sreelal/pawn-scraper/actions/workflows/rust.yml/badge.svg)
 [![sampctl](https://img.shields.io/badge/sampctl-supported-2f2f2f.svg)](https://github.com/Sreyas-Sreelal/pawn-scraper)
